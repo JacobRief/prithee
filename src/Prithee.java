@@ -25,6 +25,7 @@ public class Prithee {
         Random randomWord = new Random();
 
         String[] wordsInSonnet = sonnet.split(" ");
+
         Scanner sc = new Scanner(System.in);
 
         while(correctWordCount < 3 && incorrectWordCount < 3) {
